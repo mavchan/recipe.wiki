@@ -10,9 +10,11 @@
 
 3. Install Posgres
     - Run:
-        ````sudo apt-get update
+        ````
+        sudo apt-get update
         sudo apt-get install libpq-dev postgresql postgresql-contrib
-        (sudo) gem install pg````
+        (sudo) gem install pg
+        ````
 
 
 4. Create a database for WhyVote
