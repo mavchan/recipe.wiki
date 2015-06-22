@@ -28,7 +28,8 @@
 
 
 2. Install Rails
-    - Run `sudo gem install rails -v 4.2.1`
+    - Run `(sudo) gem install rails -v 4.2.1`
+    - (try it with sudo, and if it doesn't work, try without)
 
 
 3. Install Posgres
