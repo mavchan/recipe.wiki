@@ -1,5 +1,3 @@
-== WhyVote
-
 ## Environment Setup
 ### Ubuntu 14.04
 1. Install rbenv
