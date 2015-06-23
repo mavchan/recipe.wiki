@@ -5,7 +5,7 @@
 4. Voila!
 
 
-### Where pages are located
+### Which file is what
 * Note that in your `views` folder, there are subfolders that correspond to our models (teams, users, pages--which is just the homepage).
 * **index.html.erb** - general page for those models. often used to list out all the teams/users in the database
 * **show.html.erb** - "profile" page. displays information about a specific team/user
