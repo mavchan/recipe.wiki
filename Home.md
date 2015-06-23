@@ -5,6 +5,14 @@
 4. Voila!
 
 
+### Where pages are located
+* Note that in your `views` folder, there are subfolders that correspond to our models (teams, users, pages--which is just the homepage).
+* **index.html.erb** - general page for those models. often used to list out all the teams/users in the database
+* **show.html.erb** - "profile" page. displays information about a specific team/user
+* **edit.html.erb** - modify information for a specific team/user
+* **new.html.erb** - create a new team/user. the edit/new pages for users should be under the `devise/registrations` directory
+
+
 ### Pulling changes from GitHub
 1. Open terminal and type `cd ~/recipe`
 2. If you have any uncommitted changes, you must either commit them (steps 1-3 below) or stash them (`git stash`)
