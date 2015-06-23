@@ -1,3 +1,10 @@
+### Running the web app locally
+1. In RubyMine, go to Run > Run... > Development
+2. A window should pop up at the bottom to show you the server logs
+3. In your browser, go to `localhost:3000`
+4. Voila!
+
+
 ### Pulling changes from GitHub
 1. Open terminal and type `cd ~/recipe`
 2. If you have any uncommitted changes, you must either commit them (steps 1-3 below) or stash them (`git stash`)
