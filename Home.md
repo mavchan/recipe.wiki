@@ -26,3 +26,4 @@
 2. Add the files you've modified/created. You can run `git status` to see what files you've changed. In general, you should be pushing frequently to the repo, so you can usually do `git add -A`
 3. Commit your files: `git commit -m "Message about your commit"`
 4. Push to the remote branch: `git push -u origin master` (note, if you run this once, subsequent pushes can be done by calling `git push`)
+* NOTE: Pls provide detailed commit messages, e.g. what you worked on, what's finished, unfinished, etc.
