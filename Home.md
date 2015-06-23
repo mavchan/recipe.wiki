@@ -11,7 +11,7 @@
 * **show.html.erb** - "profile" page. displays information about a specific team/user
 * **edit.html.erb** - modify information for a specific team/user
 * **new.html.erb** - create a new team/user. the edit/new pages for users should be under the `devise/registrations` directory
-* css/javascript files are in the `assets` directory. we're using [coffeescript](http://coffeescript.org/), which is just syntactic sugar on javascript (easier to read/write). 
+* css/javascript files are in the `assets` directory. we're using [coffeescript](http://coffeescript.org/), which is just syntactic sugar on javascript (easier to read/write), and [SASS](http://sass-lang.com/) for styling, although you can write plain CSS within those files too.
 
 
 ### Pulling changes from GitHub
