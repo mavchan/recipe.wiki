@@ -6,7 +6,7 @@
     sudo apt-get install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
     ````
 
-1. Install rbenv
+1. Install rbenv, Ruby, Rails
     ````
     git clone https://github.com/sstephenson/rbenv.git .rbenv
     echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
@@ -22,16 +22,11 @@
     rbenv install 2.2.2
     rbenv global 2.2.2
     ruby -v
+    gem install rails -v 4.2.1
     gem install bundler
     ````
 
-
-2. Install Rails
-    - Run `(sudo) gem install rails -v 4.2.1`
-    - (try it with sudo, and if it doesn't work, try without)
-
-
-3. Install Posgres
+2. Install Posgres
     - Run:
     ````
     sudo apt-get update
@@ -39,16 +34,30 @@
     gem install pg
     ````
 
-
-4. Create a database for WhyVote
-    - On Ubuntu, you must be the postgres user in order to create a database:
+3. Create a database for WhyVote
+    - On Ubuntu, you must create the Postgres user "whyvote" in order to create a database:
     ````
-    sudo su postgres
+    sudo -u postgres createuser --superuser $USER
     createdb whyvote_development
     ````
 
-5. Install Rubymine (optional, recommended)
-    - [Rubymine](https://www.jetbrains.com/student/) is free for students, but you have to provide them with proof (I think a transcript will do)
+4. Install Java
+    - Run these commands in the terminal:
+    ````
+    sudo apt-get install openjdk-7-jdk
+    apt-cache search jdk
+    echo 'export JAVA_HOME=/usr/lib/jvm/java-7-openjdk' >> ~/.bashrc
+    export PATH=$PATH:/usr/lib/jvm/java-7-openjdk/bin
+    ````
+
+5. Install/Setup Rubymine (optional, recommended)
+    - [RubyMine](https://www.jetbrains.com/student/) is free for students, but you have to provide them with proof (I think a transcript will do)
+    - Can get by with the trial version for now
+    - Go to `Tools > Bundler > Install` to install project dependencies
+
+6. Migrate database
+    - In RubyMine, go to `Tools > Run Rake Task` and type `db:migrate`
+    - May need to reload rake tasks.
 
 
 ### OSX
