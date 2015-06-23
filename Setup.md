@@ -41,8 +41,11 @@
 
 
 4. Create a database for WhyVote
-    - Assuming all went well in step 4, and that you have Postgres in your `PATH`, run `createdb whyvote_development` in your terminal
-
+    - On Ubuntu, you must be the postgres user in order to create a database:
+    ````
+    sudo su postgres
+    createdb whyvote_development
+    ````
 
 5. Install Rubymine (optional, recommended)
     - [Rubymine](https://www.jetbrains.com/student/) is free for students, but you have to provide them with proof (I think a transcript will do)
