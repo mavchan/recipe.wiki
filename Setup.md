@@ -41,9 +41,10 @@
     createdb whyvote_development
     ````
 
-4. Install Java
+4. Install NodeJS and Java (more dependencies)
     - Run these commands in the terminal:
     ````
+    sudo apt-get install nodejs
     sudo apt-get install openjdk-7-jdk
     apt-cache search jdk
     echo 'export JAVA_HOME=/usr/lib/jvm/java-7-openjdk' >> ~/.bashrc
