@@ -1,6 +1,6 @@
 ### Running the web app locally
 1. In RubyMine, go to Run > Run... > Development
-2. A window should pop up at the bottom to show you the server logs
+2. A window should pop up at the bottom to show you the server logs. If something isn't working, there'll probably be errors posted here.
 3. In your browser, go to `localhost:3000`
 4. Voila!
 
