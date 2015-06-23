@@ -54,6 +54,12 @@
 5. Install/Setup Rubymine (optional, recommended)
     - [RubyMine](https://www.jetbrains.com/student/) is free for students, but you have to provide them with proof (I think a transcript will do)
     - Can get by with the trial version for now
+    ````
+    sudo mkdir -p /opt/RubyMine
+    sudo tar -zxvf **YOUR_RUBY_ZIP_FILE** --strip-components 1 -C /opt/RubyMine
+    sudo chown -R root:root /opt/RubyMine
+    sudo /opt/RubyMine/bin/rubymine.sh &
+    ````
     - Go to `Tools > Bundler > Install` to install project dependencies
 
 6. Migrate database
