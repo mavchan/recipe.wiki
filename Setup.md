@@ -48,7 +48,7 @@
     sudo apt-get install openjdk-7-jdk
     apt-cache search jdk
     echo 'export JAVA_HOME=/usr/lib/jvm/java-7-openjdk' >> ~/.bashrc
-    export PATH=$PATH:/usr/lib/jvm/java-7-openjdk/bin
+    echo 'export PATH=$PATH:/usr/lib/jvm/java-7-openjdk/bin' >> ~/.bashrc
     ````
 
 5. Install/Setup Rubymine (optional, recommended)
