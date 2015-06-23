@@ -22,7 +22,6 @@
     rbenv install 2.2.2
     rbenv global 2.2.2
     ruby -v
-    echo "gem: --no-ri --no-rdoc" > ~/.gemrc
     gem install bundler
     ````
 
@@ -37,7 +36,7 @@
     ````
     sudo apt-get update
     sudo apt-get install libpq-dev postgresql postgresql-contrib
-    (sudo) gem install pg
+    gem install pg
     ````
 
 
