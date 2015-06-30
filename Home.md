@@ -8,12 +8,14 @@
 ### Temporary way to create static pages
 1. Add a `.html` or `.html.erb` file to one of the view directories (e.g. `views/pages`)
 2. Go to the respective controller file (e.g. `controllers/pages_controller.rb`) and create a method to render your view:
+
     ````
     def new_method
       render 'pages/new_view.html.erb'
     end
     ````
 3. Go to `config/routes.rb` and add a `GET` route:
+
     ````
     get 'pages/my_new_route', to: 'pages#new_method'
     ````
