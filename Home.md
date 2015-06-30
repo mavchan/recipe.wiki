@@ -45,3 +45,5 @@
 4. Push to the remote branch: `git push -u origin master` (note, if you run this once, subsequent pushes can be done by calling `git push`)
 
 * **NOTE**: Pls provide detailed commit messages, e.g. what you worked on, what's finished, unfinished, etc.
+* [Simple git guide](http://rogerdudler.github.io/git-guide/)
+* [A little more detailed git guide](https://git-scm.com/book/en/v2)
