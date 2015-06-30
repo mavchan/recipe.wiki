@@ -5,6 +5,17 @@
 4. Voila!
 
 
+### Temporary way to create static pages
+1. Add a `.html` or `.html.erb` file to one of the view directories (e.g. `views/pages`)
+2. Go to the respective controller file (e.g. `controllers/pages_controller.rb`) and create a method to render your view:
+    def new_method
+      render 'pages/new_view.html.erb'
+    end
+3. Go to `config/routes.rb` and add a `GET` route:
+    get 'pages/my_new_route', to: 'pages#new_method'
+4. Open up the terminal in RubyMine and run `rake routes` to see if your new route has been added
+
+
 ### Which file is what
 * Note that in your `views` folder, there are subfolders that correspond to our models (teams, users, pages--which is just the homepage).
 * **index.html.erb** - general page for those models. often used to list out all the teams/users in the database
