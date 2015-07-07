@@ -1,7 +1,9 @@
 ### Link to a page
 1. In the terminal, run `rake routes`
 2. Find the page you want to link, and look at its prefix (first column)
-3. Add `<%= link_to 'Link Text', PREFIX_path %>` (this essentially compiles to `<a href='PREFIX_path'>Link Text</a>`)
+3. Add `<%= link_to 'Link Text', PREFIX_path %>`
+
+(this essentially compiles to `<a href='PREFIX_path'>Link Text</a>`)
 
 
 
