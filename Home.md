@@ -2,6 +2,7 @@
 1. In the terminal, run `rake routes`
 2. Find the page you want to link, and look at its prefix (first column)
 3. Add `<%= link_to 'Link Text', PREFIX_path %>`
+4. [For more info](http://jonathanhui.com/ruby-rails-3-routing)
 
 (this essentially compiles to `<a href='PREFIX_path'>Link Text</a>`)
 
