@@ -1,3 +1,10 @@
+### Link to a page
+1. In the terminal, run `rake routes`
+2. Find the page you want to link, and look at its prefix (first column)
+3. Add `<%= link_to 'Link Text', PREFIX_path %>` (this essentially compiles to `<a href='PREFIX_path'>Link Text</a>`)
+
+
+
 ### Running the web app locally
 1. In RubyMine, go to `Run > Run... > Development`
 2. A window should pop up at the bottom to show you the server logs. If something isn't working, there'll probably be errors posted here.
